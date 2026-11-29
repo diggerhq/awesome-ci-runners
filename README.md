@@ -2,6 +2,8 @@
 
 > 100+ places to run your CI jobs instead of GitHub-hosted runners, with honest tradeoffs. Most are a one-line change to `runs-on:`.
 
+**Made by [OpenComputer](https://opencomputer.dev), for OpenComputer.** An OpenComputer agent researched, scored and wrote this whole list from a Slack thread, logos and charts included. OpenComputer is the open-source Devin alternative: a coding agent your team works with in Slack, on its own computers, in your cloud or ours. [Try it in Slack](https://app.opencomputer.dev) · [Star it on GitHub](https://github.com/diggerhq/opencomputer)
+
 ![GitHub Actions runner tier list](assets/tier-list.png)
 
 Prices are list prices for a **2 vCPU Linux x64** runner unless noted, checked November 2026. They change often, and many comparison sites are run by the vendors themselves, so check the provider's own pricing page before you commit. Spotted something stale? Open a PR.
