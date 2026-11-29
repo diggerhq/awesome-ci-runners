@@ -26,63 +26,81 @@ Prices are list prices for a **2 vCPU Linux x64** runner unless noted, checked N
 
 ## Tier list
 
-A composite score out of 100, from our 0–10 ratings on six criteria: price 25%, speed 20%, OS/arch/GPU coverage 15%, caching and developer experience 15%, trust and maturity (track record, SOC2, not in beta) 15%, free tier 10%. The ratings are our judgment from list prices, public benchmarks and docs, November 2026. macOS- and GPU-only specialists lose points on coverage, so check the [top 10s](#top-10-by-criterion) for those. Disagree with a score? Open a PR with a source.
+A composite score out of 100, from our 0–10 ratings on seven criteria: price 20%, speed 20%, OS/arch/GPU coverage 15%, caching and developer experience 15%, trust and maturity (track record, SOC2, not in beta) 10%, free tier 10%, and bring your own cloud (runs in your AWS, GCP or Azure account, or on your own hardware) 10%. The ratings are our judgment from list prices, public benchmarks and docs, November 2026. It covers 60 providers: hosted runners, runners in your own cloud, the main self-hosted tools and macOS hosts. macOS- and GPU-only specialists lose points on coverage, so check the [top 10s](#top-10-by-criterion) for those. Disagree with a score? Open a PR with a source.
 
 | Tier | Provider (score) |
 |---|---|
-| **S** | RunsOn (79), Namespace (78), Blacksmith (78) |
-| **A** | WarpBuild (74), Avrea (74), Depot (72) |
-| **B** | Ubicloud (66), Cirun (66), Sengi (64), HyperEnv (64), SuperCI (62), Lizard (62), Jog (62), GitHub-hosted (62), DiscountRunners (62) |
-| **C** | Luxor (61), Celesto (61), BuildPulse (61), Manage Runners (60), StarSling (59), runners.io (58), Skipbox (58), Machine.dev (58), Buildkite hosted (58) |
-| **D** | exe.dev (56), Preloop (56), Actuated (56), Vitko (55), GetMac (55), FlameWill (55), enomem (54), Revyl (54), NoMac (54), AWS CodeBuild (54), Bitrise (53), RunJob (52), InstaBox (52) |
-| **E** | compiler.dev (51), Latchkey (50), tempus.build (49), boat (49), CRACI (43) |
+| **S** | RunsOn (80), WarpBuild (76), ARC (74) |
+| **A** | Depot (73), Namespace (72), Blacksmith (72), Philips runners (71), Avrea (70), Cirun (69) |
+| **B** | HyperEnv (67), Aspect Workflows (66), SuperCI (65), Ubicloud (64), Manage Runners (62) |
+| **C** | GitHub-hosted (59), Actuated (59), gcrunner (58), enomem (58), Sengi (58), Codemagic (58), Azure ACA jobs (58), DiscountRunners (57), AWS CodeBuild (57), Xcode Cloud (56), Luxor (56), Lizard (56), Jog (56), BuildPulse (56), Appcircle (56), Celesto (55), Buildkite hosted (55) |
+| **D** | runners.io (54), StarSling (54), Machine.dev (54), Skipbox (52), Preloop (52), Anka (52), exe.dev (51), Vitko (51), GetMac (50), Bitrise (50), Revyl (49), NoMac (49), MacStadium Orka (49), FlameWill (49), RunJob (48), InstaBox (47) |
+| **E** | compiler.dev (46), AWS EC2 Mac (46), tempus.build (45), Latchkey (45), boat (44), Scaleway Mac (44), My Remote Mac (42), OakHost (41), RentaMac (40), Flow Swiss (40), MacRun (39), CRACI (39), MacinCloud (38) |
 
 <details><summary>All scores</summary>
 
-| # | Provider | Score | Price | Speed | Coverage | Cache & DX | Trust | Free tier |
-|---|---|---|---|---|---|---|---|---|
-| 1 | RunsOn | **79** | 9 | 8 | 8 | 7 | 8 | 6 |
-| 2 | Namespace | **78** | 5 | 10 | 8 | 9 | 9 | 6 |
-| 3 | Blacksmith | **78** | 5.5 | 9 | 7 | 9.5 | 9 | 8 |
-| 4 | WarpBuild | **74** | 5.5 | 8 | 8 | 8.5 | 9 | 6 |
-| 5 | Avrea | **74** | 5.5 | 9.5 | 8 | 8.5 | 6 | 8 |
-| 6 | Depot | **72** | 2.5 | 9 | 10 | 10 | 9 | 4 |
-| 7 | Ubicloud | **66** | 9 | 5 | 4 | 6 | 8 | 7 |
-| 8 | Cirun | **66** | 8 | 6 | 7 | 5 | 7 | 6 |
-| 9 | Sengi | **64** | 9.5 | 7 | 2 | 5 | 5 | 8 |
-| 10 | HyperEnv | **64** | 8 | 6 | 6 | 6 | 6 | 5 |
-| 11 | SuperCI | **62** | 9 | 6 | 5 | 5 | 4 | 7 |
-| 12 | Lizard | **62** | 10 | 6 | 2 | 7 | 4 | 5 |
-| 13 | Jog | **62** | 9 | 6 | 2 | 5 | 5 | 9 |
-| 14 | GitHub-hosted | **62** | 3 | 5 | 10 | 5 | 10 | 7 |
-| 15 | DiscountRunners | **62** | 8 | 6.5 | 6 | 8 | 3 | 3 |
-| 16 | Luxor | **61** | 5.5 | 6.5 | 4 | 6 | 6 | 10 |
-| 17 | Celesto | **61** | 9.5 | 5 | 2 | 6 | 5 | 8 |
-| 18 | BuildPulse | **61** | 5.5 | 7 | 4 | 7 | 6 | 8 |
-| 19 | Manage Runners | **60** | 9 | 6 | 3 | 6 | 4 | 6 |
-| 20 | StarSling | **59** | 5.5 | 8.5 | 4 | 7 | 5 | 4 |
-| 21 | runners.io | **58** | 5.5 | 6 | 6 | 6 | 4 | 8 |
-| 22 | Skipbox | **58** | 8 | 7 | 2 | 7 | 4 | 4 |
-| 23 | Machine.dev | **58** | 6 | 6 | 6 | 5 | 6 | 5 |
-| 24 | Buildkite hosted | **58** | 3 | 6 | 7 | 7 | 9 | 4 |
-| 25 | exe.dev | **56** | 7 | 7 | 2 | 6 | 5 | 5 |
-| 26 | Preloop | **56** | 7 | 7 | 2 | 8 | 3 | 5 |
-| 27 | Actuated | **56** | 6 | 7 | 4 | 5 | 7 | 3 |
-| 28 | Vitko | **55** | 7.5 | 7 | 2 | 6 | 3 | 6 |
-| 29 | GetMac | **55** | 7 | 7 | 2 | 5 | 6 | 4 |
-| 30 | FlameWill | **55** | 9.5 | 6 | 2 | 4 | 4 | 4 |
-| 31 | enomem | **54** | 8 | 5 | 4 | 4 | 4 | 6 |
-| 32 | Revyl | **54** | 6 | 6 | 2 | 6 | 5 | 7 |
-| 33 | NoMac | **54** | 9 | 6 | 2 | 5 | 3 | 4 |
-| 34 | AWS CodeBuild | **54** | 4 | 4 | 7 | 5 | 9 | 5 |
-| 35 | Bitrise | **53** | 3 | 6 | 4 | 7 | 8 | 5 |
-| 36 | RunJob | **52** | 8 | 5 | 2 | 5 | 4 | 6 |
-| 37 | InstaBox | **52** | 9 | 5 | 2 | 4 | 2 | 7 |
-| 38 | compiler.dev | **51** | 6.5 | 6 | 4 | 4 | 5 | 3 |
-| 39 | Latchkey | **50** | 7 | 5 | 2 | 6 | 4 | 4 |
-| 40 | tempus.build | **49** | 5.5 | 6 | 2 | 6 | 5 | 4 |
-| 41 | boat | **49** | 5 | 6 | 2 | 7 | 5 | 3 |
-| 42 | CRACI | **43** | 5.5 | 5 | 2 | 4 | 4 | 4 |
+| # | Provider | Score | Price | Speed | Coverage | Cache & DX | Trust | Free tier | BYOC |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | RunsOn | **80** | 9 | 8 | 8 | 7 | 8 | 6 | 10 |
+| 2 | WarpBuild | **76** | 5.5 | 8 | 8 | 8.5 | 9 | 6 | 9 |
+| 3 | ARC | **74** | 8 | 6 | 7 | 4 | 10 | 10 | 10 |
+| 4 | Depot | **73** | 2.5 | 9 | 10 | 10 | 9 | 4 | 7 |
+| 5 | Namespace | **72** | 5 | 10 | 8 | 9 | 9 | 6 | 2 |
+| 6 | Blacksmith | **72** | 5.5 | 9 | 7 | 9.5 | 9 | 8 | 1 |
+| 7 | Philips runners | **71** | 8 | 6 | 6 | 4 | 8 | 10 | 10 |
+| 8 | Avrea | **70** | 5.5 | 9.5 | 8 | 8.5 | 6 | 8 | 1 |
+| 9 | Cirun | **69** | 8 | 6 | 7 | 5 | 7 | 6 | 10 |
+| 10 | HyperEnv | **67** | 8 | 6 | 6 | 6 | 6 | 5 | 10 |
+| 11 | Aspect Workflows | **66** | 4 | 9 | 5 | 9 | 7 | 2 | 10 |
+| 12 | SuperCI | **65** | 9 | 6 | 5 | 5 | 4 | 7 | 9 |
+| 13 | Ubicloud | **64** | 9 | 5 | 4 | 6 | 8 | 7 | 6 |
+| 14 | Manage Runners | **62** | 9 | 6 | 3 | 6 | 4 | 6 | 9 |
+| 15 | GitHub-hosted | **59** | 3 | 5 | 10 | 5 | 10 | 7 | 3 |
+| 16 | Actuated | **59** | 6 | 7 | 4 | 5 | 7 | 3 | 9 |
+| 17 | gcrunner | **58** | 8 | 5 | 3 | 4 | 4 | 8 | 10 |
+| 18 | enomem | **58** | 8 | 5 | 4 | 4 | 4 | 6 | 10 |
+| 19 | Sengi | **58** | 9.5 | 7 | 2 | 5 | 5 | 8 | 1 |
+| 20 | Codemagic | **58** | 5 | 7 | 6 | 6 | 7 | 7 | 2 |
+| 21 | Azure ACA jobs | **58** | 8 | 4 | 2 | 3 | 8 | 8 | 10 |
+| 22 | DiscountRunners | **57** | 8 | 6.5 | 6 | 8 | 3 | 3 | 1 |
+| 23 | AWS CodeBuild | **57** | 4 | 4 | 7 | 5 | 9 | 5 | 9 |
+| 24 | Xcode Cloud | **56** | 8 | 6 | 1 | 6 | 9 | 8 | 1 |
+| 25 | Luxor | **56** | 5.5 | 6.5 | 4 | 6 | 6 | 10 | 1 |
+| 26 | Lizard | **56** | 10 | 6 | 2 | 7 | 4 | 5 | 1 |
+| 27 | Jog | **56** | 9 | 6 | 2 | 5 | 5 | 9 | 1 |
+| 28 | BuildPulse | **56** | 5.5 | 7 | 4 | 7 | 6 | 8 | 1 |
+| 29 | Appcircle | **56** | 5 | 6 | 5 | 6 | 6 | 6 | 6 |
+| 30 | Celesto | **55** | 9.5 | 5 | 2 | 6 | 5 | 8 | 1 |
+| 31 | Buildkite hosted | **55** | 3 | 6 | 7 | 7 | 9 | 4 | 3 |
+| 32 | runners.io | **54** | 5.5 | 6 | 6 | 6 | 4 | 8 | 1 |
+| 33 | StarSling | **54** | 5.5 | 8.5 | 4 | 7 | 5 | 4 | 1 |
+| 34 | Machine.dev | **54** | 6 | 6 | 6 | 5 | 6 | 5 | 2 |
+| 35 | Skipbox | **52** | 8 | 7 | 2 | 7 | 4 | 4 | 1 |
+| 36 | Preloop | **52** | 7 | 7 | 2 | 8 | 3 | 5 | 1 |
+| 37 | Anka | **52** | 4 | 7 | 2 | 5 | 7 | 3 | 9 |
+| 38 | exe.dev | **51** | 7 | 7 | 2 | 6 | 5 | 5 | 1 |
+| 39 | Vitko | **51** | 7.5 | 7 | 2 | 6 | 3 | 6 | 1 |
+| 40 | GetMac | **50** | 7 | 7 | 2 | 5 | 6 | 4 | 1 |
+| 41 | Bitrise | **50** | 3 | 6 | 4 | 7 | 8 | 5 | 2 |
+| 42 | Revyl | **49** | 6 | 6 | 2 | 6 | 5 | 7 | 1 |
+| 43 | NoMac | **49** | 9 | 6 | 2 | 5 | 3 | 4 | 1 |
+| 44 | MacStadium Orka | **49** | 3 | 7 | 2 | 5 | 8 | 2 | 8 |
+| 45 | FlameWill | **49** | 9.5 | 6 | 2 | 4 | 4 | 4 | 1 |
+| 46 | RunJob | **48** | 8 | 5 | 2 | 5 | 4 | 6 | 1 |
+| 47 | InstaBox | **47** | 9 | 5 | 2 | 4 | 2 | 7 | 1 |
+| 48 | compiler.dev | **46** | 6.5 | 6 | 4 | 4 | 5 | 3 | 1 |
+| 49 | AWS EC2 Mac | **46** | 2 | 7 | 2 | 3 | 9 | 2 | 10 |
+| 50 | tempus.build | **45** | 5.5 | 6 | 2 | 6 | 5 | 4 | 1 |
+| 51 | Latchkey | **45** | 7 | 5 | 2 | 6 | 4 | 4 | 1 |
+| 52 | boat | **44** | 5 | 6 | 2 | 7 | 5 | 3 | 1 |
+| 53 | Scaleway Mac | **44** | 6 | 6 | 2 | 2 | 7 | 2 | 5 |
+| 54 | My Remote Mac | **42** | 6 | 7 | 2 | 2 | 4 | 2 | 4 |
+| 55 | OakHost | **41** | 6 | 6 | 2 | 2 | 6 | 1 | 4 |
+| 56 | RentaMac | **40** | 6 | 6 | 2 | 2 | 4 | 2 | 4 |
+| 57 | Flow Swiss | **40** | 5 | 6 | 2 | 2 | 6 | 2 | 4 |
+| 58 | MacRun | **39** | 6 | 6 | 2 | 2 | 3 | 2 | 4 |
+| 59 | CRACI | **39** | 5.5 | 5 | 2 | 4 | 4 | 4 | 1 |
+| 60 | MacinCloud | **38** | 5 | 5 | 2 | 3 | 6 | 2 | 3 |
 </details>
 
 ## Top 10 by criterion
