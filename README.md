@@ -249,6 +249,7 @@ Public repos: GitHub-hosted is free and unlimited.
 | [Preloop](https://preloop.dev) | ~$0.0026–0.003 | −50–57% | 1,000 min/mo (by request) |
 | [compiler.dev](https://compiler.dev) | $0.003 ($0.002 for orgs before Nov 4) | −50% | — |
 | [Sengi](https://sengi.run) Premium | $0.003 | −50% | — |
+| [Groundbox](https://groundbox.dev/pricing) | $0.0035 | −42% | 3,000 min/mo |
 | [Blacksmith](https://www.blacksmith.sh) | $0.004 | −33% | 3,000 min/mo |
 | [WarpBuild](https://www.warpbuild.com) | $0.004 | −33% | $10 credit |
 | [Avrea](https://avrea.com) | $0.004 | −33% | 3,000 min/mo |
@@ -298,6 +299,9 @@ Someone else runs the machines. Install a GitHub App and change `runs-on:`.
 - [FlameWill](https://flamewill.com) - ARM64 runners in the EU, sized by memory.
   - ➕ Cheapest ARM rate, up to 32 GB RAM on small vCPU counts.
   - ➖ arm64 only (x64 announced), prepaid balance.
+- [Groundbox](https://groundbox.dev/ci-runners) - A Firecracker VM per job on dedicated bare-metal servers, for GitHub Actions and GitLab CI, plus sandboxes for coding agents.
+  - ➕ $0.0035/min at 2 vCPU, 3,000 free minutes a month, arm64 from $0.003/min, macOS ($0.05/min) and Windows, `runs-on: groundbox` picks the size per job, webhooks the moment a job fails.
+  - ➖ New in 2026. No GPU runners.
 - [IBM Power and Z runners](https://github.com/IBM/actionspz) - Hosted runners on real ppc64le and s390x hardware.
   - ➕ Free for approved open source projects. ➖ Apply per project.
 - [Incredibuild CI Runners](https://www.incredibuild.com/ci-runners) - `runs-on: incredibuild-runner` with Incredibuild's build cache built in.
