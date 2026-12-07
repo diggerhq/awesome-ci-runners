@@ -397,6 +397,7 @@ Companies that built VMs for AI agents now sell the same machines as CI runners.
 - [OakHost](https://www.oakhost.com) - Dedicated Mac minis in Germany, from €70/mo.
 - [My Remote Mac](https://myremotemac.com) - Dedicated M4 and M6 Mac minis, daily or monthly.
 - [RentaMac](https://rentamac.io) - Dedicated Mac minis from about $4/day.
+- [SoloRack](https://solorack.com/pricing/) - Dedicated Mac mini M6 or M4, one whole Mac per customer, daily, weekly or monthly from $99/mo. Mac Studio M5 Ultra coming soon.
 - [MacWeb](https://macweb.com) - Mac mini clusters for CI, enterprise sales.
 - [Xcode Cloud](https://developer.apple.com/xcode-cloud/) - Apple's own CI, 25 hours/mo with the developer program.
 - [Expo EAS Build](https://expo.dev/pricing) - Hosted iOS and Android builds for React Native.
