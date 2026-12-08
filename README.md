@@ -279,6 +279,9 @@ Someone else runs the machines. Install a GitHub App and change `runs-on:`.
 - [Blacksmith](https://www.blacksmith.sh) - Gaming-class CPUs with colocated Docker layer cache and sticky disks.
   - ➕ Strong Docker caching, no plan fee, 3,000 free minutes, ARM at $0.0025.
   - ➖ Cache add-ons billed per GB. macOS ($0.08) costs more than GitHub. Windows in beta.
+- [CI Router](https://ci-router.com/) - Managed Linux runners for GitHub Actions across compute providers.
+  - ➕ Opt in per job with `runs-on: ci-router`; choose automatic sizing or a fixed vCPU label.
+  - ➖ Requires a [paid plan](https://ci-router.com/pricing). Linux only, with a minimal image and provider-specific capabilities.
 - [compiler.dev](https://compiler.dev) - Cheap hosted runners with automatic fallback to GitHub.
   - ➕ Low rate, simple switch, macOS M4 Pro from $0.028.
   - ➖ Prepaid credit, no free tier.
