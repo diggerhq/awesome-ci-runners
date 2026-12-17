@@ -390,6 +390,7 @@ Companies that built VMs for AI agents now sell the same machines as CI runners.
 - [NoMac](https://nomac.app) - Fresh macOS VMs per job from $0.015/min, plus Macs for agents.
   - ➖ The CI product is mostly described on its own blog. Verify before adopting.
 - [Revyl](https://revyl.com) - Single-use Macs, `runs-on: revyl-macos`, $0.05/min, 1,200 free minutes, plus device testing.
+- [Macswarm](https://macswarm.com/) - Hosted macOS Pods on shared Apple silicon with Xcode and iOS Simulators preinstalled, built for coding agents and CI. Free plan with 3 Pod-hours, Pro $99/mo for 300 Pod-hours, then $0.40/Pod-hour.
 - [Anka Build Cloud](https://veertu.com/anka-build/) - macOS VMs on your own Macs or EC2 Mac, licensed.
 - [AWS EC2 Mac](https://aws.amazon.com/ec2/instance-types/mac/) - Mac minis as dedicated hosts. Works with RunsOn, Anka and Orka. 24-hour minimum.
 - [MacinCloud](https://www.macincloud.com) - Long-running Mac rental with a runner plan for GitHub, GitLab, Azure and Bitbucket.
