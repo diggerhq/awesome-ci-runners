@@ -238,6 +238,7 @@ Public repos: GitHub-hosted is free and unlimited.
 | Provider | $/min, 2 vCPU x64 | vs GitHub | Free usage |
 |---|---|---|---|
 | [Lizard](https://lizard.build/ci) | $0.00027 | −96% | 7-day trial |
+| [PC Place](https://pc.place/guides/github-actions-runners) | $0.00027 (4 GB); $0.0005 for 8 GB | −96% | — |
 | [Celesto](https://celesto.ai/ci) | $0.00067 | −89% | $5 trial credit |
 | [FlameWill](https://flamewill.com) | $0.0009 (arm64 only) | −85% | — |
 | [Sengi](https://sengi.run) Basic | $0.001 | −83% | 3,000 min/mo |
@@ -361,6 +362,9 @@ Companies that built VMs for AI agents now sell the same machines as CI runners.
 - [InstaBox](https://instabox.sh/docs/use-cases/ci) - Cloud computers for agents, usable as runners.
   - ➕ Very low per-hour machine pricing, free tier.
   - ➖ Seen as self-hosted by GitHub, so npm trusted publishing doesn't work. Reports of the service going away: confirm before adopting.
+- [PC Place](https://pc.place/guides/github-actions-runners) - Always-on cloud computers for AI agents; for CI, a fresh VM per job with `runs-on: pc-place-8gb`, deleted when the job ends.
+  - ➕ $0.0005/min for 2 vCPU and 8 GB, a whole VM with Docker and passwordless sudo, Node.js, Python and Go in the tool cache.
+  - ➖ Linux x64 only, up to 4 vCPU and 16 GB.
 - [Namespace Devboxes](https://namespace.so/devbox) - Same platform as its runners, for agents.
 - [exe.dev](https://exe.dev/deploy/github-actions) - Agent VMs with a guide for using them as runners.
   - ➕ A runner per job cloned from a warm VM in under half a second, flat $15/mo plan.
