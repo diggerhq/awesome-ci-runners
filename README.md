@@ -512,6 +512,7 @@ Not runners, but often the bigger speedup: skip work instead of doing it faster.
 - [BuildBuddy](https://www.buildbuddy.io) - Bazel remote cache, remote execution and workflows, generous free tier.
 - [NativeLink](https://nativelink.com) - Source-available remote execution and cache for Bazel, Buck2 and others.
 - [Develocity](https://develocity.ai) - Gradle and Maven build cache, test distribution and predictive test selection.
+- [Depot Cache](https://depot.dev/docs/cache/overview) - Remote cache for Bazel, Gradle, Go, Turborepo, sccache and more. Cache only, no remote execution.
 - [Turborepo Remote Cache](https://turborepo.dev/docs/core-concepts/remote-caching) - Vercel-hosted cache for JS monorepos.
 
 ## Hosted runners on other CI platforms
