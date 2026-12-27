@@ -245,6 +245,7 @@ Public repos: GitHub-hosted is free and unlimited.
 | [Ubicloud](https://www.ubicloud.com/use-cases/github-actions) | $0.00125 | −79% | $2.50 credit/mo |
 | [DiscountRunners](https://discountrunners.io) | $0.00175 | −71% | Waitlist |
 | [Vitko Runners](https://vitko.inc) | $0.002 | −67% | 2,000 min/mo |
+| [Zipline](https://zipline.fast) | $0.002 | −67% | 6,000 min/mo |
 | [Latchkey](https://latchkey.dev) | $0.0025 | −58% | Plans from $5/mo |
 | [Preloop](https://preloop.dev) | ~$0.0026–0.003 | −50–57% | 1,000 min/mo (by request) |
 | [compiler.dev](https://compiler.dev) | $0.003 ($0.002 for orgs before Nov 4) | −50% | — |
@@ -347,6 +348,9 @@ Someone else runs the machines. Install a GitHub App and change `runs-on:`.
 - [WarpBuild](https://www.warpbuild.com) - Linux, ARM, macOS and Windows, hosted or in your cloud.
   - ➕ Widest OS coverage, snapshots, BYOC on AWS, GCP or Azure.
   - ➖ Smallest Windows runner is 4 vCPU ($0.016).
+- [Zipline](https://zipline.fast) - A new Linux VM for every job, 2 to 64 vCPU, with the same rate per vCPU on every size.
+  - ➕ Billed by the millisecond, queue time free, 12,000 free vCPU-minutes a month (6,000 minutes on 2 vCPU), 500 GiB of free Actions cache.
+  - ➖ Linux x64 only: no ARM, macOS, Windows or GPU. Docker layer cache is billed per GiB.
 
 ## Agent sandboxes that also run CI
 
