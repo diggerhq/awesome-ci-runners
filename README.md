@@ -392,7 +392,7 @@ Companies that built VMs for AI agents now sell the same machines as CI runners.
 - [Revyl](https://revyl.com) - Single-use Macs, `runs-on: revyl-macos`, $0.05/min, 1,200 free minutes, plus device testing.
 - [XenoBox](https://xenobox.dev/) - GitHub Actions macOS runners on Apple silicon, `runs-on: xenobox-macos-latest`, [$0.03/min](https://docs.xenobox.dev/reference/pricing) billed by the second.
   - ➕ No monthly base fee, 25GB Actions cache and 25GB sticky disk included per organization.
-  - ➖ GitHub organizations only, macOS only, no free trial, no spending limit that stops jobs.
+  - ➖ GitHub organizations only, macOS only, no spending limit that stops paid jobs. Free trial: 200 macOS minutes, no card, once per organization, 30 days from the first job, one job at a time, up to 30 minutes per job.
 - [Anka Build Cloud](https://veertu.com/anka-build/) - macOS VMs on your own Macs or EC2 Mac, licensed.
 - [AWS EC2 Mac](https://aws.amazon.com/ec2/instance-types/mac/) - Mac minis as dedicated hosts. Works with RunsOn, Anka and Orka. 24-hour minimum.
 - [MacinCloud](https://www.macincloud.com) - Long-running Mac rental with a runner plan for GitHub, GitLab, Azure and Bitbucket.
