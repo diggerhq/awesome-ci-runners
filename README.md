@@ -245,6 +245,7 @@ Public repos: GitHub-hosted is free and unlimited.
 | [Ubicloud](https://www.ubicloud.com/use-cases/github-actions) | $0.00125 | −79% | $2.50 credit/mo |
 | [DiscountRunners](https://discountrunners.io) | $0.00175 | −71% | Waitlist |
 | [Vitko Runners](https://vitko.inc) | $0.002 | −67% | 2,000 min/mo |
+| [TestMu Embody](https://www.testmuai.com/embody/github-actions-runners/) | $0.002 | −67% | 600 min, one-time |
 | [Latchkey](https://latchkey.dev) | $0.0025 | −58% | Plans from $5/mo |
 | [Preloop](https://preloop.dev) | ~$0.0026–0.003 | −50–57% | 1,000 min/mo (by request) |
 | [compiler.dev](https://compiler.dev) | $0.003 ($0.002 for orgs before Nov 4) | −50% | — |
@@ -338,6 +339,9 @@ Someone else runs the machines. Install a GitHub App and change `runs-on:`.
 - [tempus.build](https://tempus.build) - EU-hosted runners with signed images, SBOM and SLSA provenance.
   - ➕ Supply-chain transparency, the app gets no access to your code, per-second billing.
   - ➖ Orgs only, 8 vCPU on request.
+- [TestMu Embody](https://www.testmuai.com/embody/github-actions-runners/) - Linux and macOS runners from TestMu AI (formerly LambdaTest).
+  - ➕ Low x64 rate, ARM at $0.00125, macOS on M4 at $0.04, 2–32 vCPU on Linux, fresh VM per job.
+  - ➖ Orgs only. No Windows, and no Homebrew or `sudo` on macOS yet. Bills whole minutes. No published speed benchmark.
 - [Ubicloud](https://www.ubicloud.com/use-cases/github-actions) - Open source cloud (AGPL) on bare metal.
   - ➕ Among the lowest rates, x64 and ARM at the same price, open source.
   - ➖ No macOS or Windows. New accounts default to the pricier premium tier. Slow on some benchmarks.
